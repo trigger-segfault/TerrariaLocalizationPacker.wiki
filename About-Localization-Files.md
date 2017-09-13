@@ -3,7 +3,7 @@
 Terraria's localizations are stored in .json that are modifiable with any text editor. There are multiple files with different categories for each language.
 
 ## File Format
-Localization files are formatted as seen below. Translations are referenced in game by looking up `"Category.Entry"`. If a localization file has a syntax error in it then it may not load thus reducing Terraria's texts to their ID names.
+Localization files are formatted as seen below. Translations are referenced in game by looking up `"Category.Entry"`. The ordering of entries and categories within translation files is irrelevant. If a localization file has a syntax error in it then it may not load thus reducing Terraria's texts to their ID names.
 
 ```json
 {
@@ -18,7 +18,7 @@ Localization files are formatted as seen below. Translations are referenced in g
 ```
 
 ## Special Formatting
-Some translations have special formatting that requires texts be injected in, in a position dependent on the grammar of the language. Others rely on the name of another defined translation for use within the translation.
+Some translations have special formatting that requires texts be inserted in a position dependent on the grammar of the language. Others rely on the name of another defined translation for use within the translation.
 
 ```json
 {
@@ -40,11 +40,12 @@ Some translations have special formatting that requires texts be injected in, in
 }
 ```
 
-`{0}`, `{1}`, `{2}` Are used to format translations by injecting text.
+`{0}`, `{1}`, `{2}` Are used to format translations by inserting text at the specified position. The numbering is the ordering of the parameters when formatting the text. So in `"{0}ft {1}in"`, `{0}` will always be feet and `{1}` will always be inches no matter which order the `{#}`'s appear in.
 
-`{$Category.Entry}` Is used to reference another translation within the translation. Normal text can still exist in an translation when another translation is referenced.
+`{$Category.Entry}` Is used to reference another translation within the translation. Normal text can still exist in a translation when another translation is referenced.
 
 ## Escape Characters
+Escape characters are used to insert characters that would normally interrupt the formatting of the file. Each code below can be used to insert the specified character.
 
 Code|Result
 :--|:--
