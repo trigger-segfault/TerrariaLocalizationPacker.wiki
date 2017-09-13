@@ -2,6 +2,8 @@
 
 Terraria's localizations are stored in .json that are modifiable with any text editor. There are multiple files with different categories for each language.
 
+![Unpacked localization files](https://i.imgur.com/ZK5rSxP.png)
+
 ## File Format
 Localization files are formatted as seen below. Translations are referenced in game by looking up `"Category.Entry"`. The ordering of entries and categories within translation files is irrelevant. If a localization file has a syntax error in it then it may not load thus reducing Terraria's texts to their ID names.
 
