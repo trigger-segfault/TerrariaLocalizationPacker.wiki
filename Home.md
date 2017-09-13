@@ -10,7 +10,7 @@ A manager for packing and unpacking Terraria localization .json files.
 
 See the following pages for all of the information you'll need on Terraria Localization Packer.
 
-* **[[Terraria Localization]]**
+* **[[About Localization Files]]**
 * **[[Credits]]**
 
 ***
