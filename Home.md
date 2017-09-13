@@ -1,6 +1,6 @@
 # **Welcome to the Localization Packer Wiki!** ![AppIcon](https://i.imgur.com/MxXCC9K.png)
 
-![Window Preview](https://i.imgur.com/SGGhGYv.png)
+![Window Preview](https://i.imgur.com/6KZJUQi.png)
 
 A manager for packing and unpacking Terraria localization .json files.
 
