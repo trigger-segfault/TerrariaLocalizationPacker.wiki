@@ -7,4 +7,4 @@ Below are all the resources used to create Terraria Localization Packer.
 
 ### Code & Libraries Used
 
-* Packing cababilities thanks to [Mono.Cecil](http://www.mono-project.com/docs/tools+libraries/libraries/Mono.Cecil/).
+* Patching cababilities thanks to the IL.cs class from [TerrariaPatcher](https://github.com/dougbenham/TerrariaPatcher) and [Mono.Cecil](http://www.mono-project.com/docs/tools+libraries/libraries/Mono.Cecil/).
