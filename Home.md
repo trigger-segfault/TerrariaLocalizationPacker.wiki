@@ -4,7 +4,7 @@
 
 A manager for packing and unpacking Terraria localization .json files.
 
-### [![Get Terraria Localization Packer](https://i.imgur.com/WYEvC5D.png)](https://github.com/trigger-death/TerrariaLocalizationPacker/releases/tag/1.0.0.2)
+### [![Get Terraria Localization Packer](https://i.imgur.com/WYEvC5D.png)](https://github.com/trigger-death/TerrariaLocalizationPacker/releases/latest)
 
 ***
 
